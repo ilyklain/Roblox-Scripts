@@ -1,9 +1,8 @@
 {
   "name": "roblox-server-watcher",
   "version": "1.0.0",
-  "description": "Script by papi snacky.",
+  "description": "Script by papi strawyh to monitor Roblox game servers and send notifications to Discord when new servers are available",
   "main": "serverWatcher.js",
-  "type": "module",
   "scripts": {
     "start": "node serverWatcher.js"
   },
